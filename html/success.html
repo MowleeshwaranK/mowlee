@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yes! 💕</title>
+    <link rel="stylesheet" href="success.css">
+</head>
+<body>
+    <div class="celebration">
+        <div class="hearts">
+            <div class="heart">💖</div>
+            <div class="heart">💕</div>
+            <div class="heart">💗</div>
+            <div class="heart">💝</div>
+            <div class="heart">💘</div>
+        </div>
+        
+        <div class="party-poppers">
+            <div class="popper">🎉</div>
+            <div class="popper">🎊</div>
+            <div class="popper">🎉</div>
+            <div class="popper">🎊</div>
+        </div>
+        
+        <div class="message-box">
+            <h1>Your submission will be stored in my heart 💖🎉</h1>
+            <div class="romantic-text">
+                <p>Forever and always! 💕</p>
+            </div>
+            <button id="statusBtn" class="status-btn">Status of Love 💌</button>
+            <div id="statusMessage" class="status-message" style="display: none;">
+                <p>Many girls are in waiting list, so you are also added to this list! 📝💕</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById('statusBtn').addEventListener('click', function() {
+            const message = document.getElementById('statusMessage');
+            message.style.display = message.style.display === 'none' ? 'block' : 'none';
+        });
+    </script>
+</body>
+</html>

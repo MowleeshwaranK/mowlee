@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+}
+
+.background {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #87CEEB, #98D8E8);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tree {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.trunk {
+    width: 60px;
+    height: 200px;
+    background: #8B4513;
+    border-radius: 30px;
+    margin: 0 auto;
+}
+
+.leaves {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, #32CD32, #228B22, #FF69B4, #FFD700, #FF6347);
+    border-radius: 50%;
+    position: relative;
+    top: -150px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: sway 3s ease-in-out infinite;
+}
+
+@keyframes sway {
+    0%, 100% { transform: translateX(-50%) rotate(-2deg); }
+    50% { transform: translateX(-50%) rotate(2deg); }
+}
+
+.bird {
+    position: absolute;
+    font-size: 30px;
+    animation: fly 4s ease-in-out infinite;
+}
+
+.bird1 {
+    top: -100px;
+    left: -50px;
+    animation-delay: 0s;
+}
+
+.bird2 {
+    top: -80px;
+    right: -50px;
+    animation-delay: 2s;
+}
+
+@keyframes fly {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.proposal-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    position: relative;
+}
+
+.proposal-box h1 {
+    font-size: 2.5em;
+    color: #FF1493;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.yes-btn, .no-btn {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.yes-btn {
+    background: #32CD32;
+    color: white;
+}
+
+.yes-btn:hover {
+    background: #228B22;
+    transform: scale(1.1);
+}
+
+.no-btn {
+    background: #FF6347;
+    color: white;
+    position: relative;
+    transition: all 0.5s ease;
+}
+
+.no-btn:hover {
+    background: #FF4500;
+}
